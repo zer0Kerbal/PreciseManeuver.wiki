@@ -1,4 +1,4 @@
 Welcome to the PreciseManeuver wiki!
 Welcome to the PreciseManeuver wiki!
 
-![settings]()
+![settings](./img/config.gif)
