@@ -1,3 +1,3 @@
 Welcome to the PreciseManeuver wiki!
 
-![settings](/img/config.gif)
+![settings](./img/config.gif)
